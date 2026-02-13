@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Assignment Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>📚 Assignment Planner</h2>
+
+    <div class="form-area">
+        <input type="text" id="taskInput" placeholder="Enter assignment name">
+
+        <select id="subject">
+            <option value="Maths">Maths</option>
+            <option value="Science">Science</option>
+            <option value="Computer">Computer</option>
+        </select>
+
+        <input type="date" id="dueDate">
+
+        <button onclick="addTask()">Add Task</button>
+    </div>
+
+    <ul id="taskList"></ul>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
